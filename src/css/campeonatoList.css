@@ -1,0 +1,209 @@
+/* listaCampeonatos.css */
+.listaCampeonatos-corpo {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.listaCampeonatos-subtitulo {
+    width: 100%;
+    text-align: center;
+}
+
+.containerCampeonatos {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 5%;
+    width: 100%;
+    gap: 20px;
+}
+
+.listaCampeonatos-card-campeonato-criado {
+    border-radius: 20px;
+    background: rgba(237, 40, 67, 0.06);
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.25);
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 30% 15% 15% 20%;
+    justify-items: center;
+    gap: 10px;
+    width: 90%;
+    padding: 5%;
+}
+
+.listaCampeonatos-nome-campeonato {
+    grid-column: 1/3;
+    text-align: center;
+}
+
+.listaCampeonatos-data {
+    display: flex;
+    align-items: center;
+    padding: 3px;
+    grid-column: 1/3;
+}
+
+.listaCampeonatos-localizacao {
+    grid-column: 1/3;
+}
+
+.listaCampeonatos-btn-participar {
+    background: none;
+    border: none;
+    /* remove borda */
+    outline: none;
+    /* remove outline ao focar */
+    box-shadow: none;
+    height: 100%;
+    grid-column: 1/3;
+    background-color: var(--roxo);
+    color: white;
+    font-weight: bold;
+    width: 90%;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.listaCampeonatos-btn-inscrito {
+    background: none;
+    /* remove cor de fundo */
+    border: none;
+    /* remove borda */
+    outline: none;
+    /* remove outline ao focar */
+    box-shadow: none;
+    height: 100%;
+    grid-column: 1/3;
+    background-color: var(--verde);
+    color: white;
+    font-weight: bold;
+    width: 90%;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.itemCampeonato-icon{
+      display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-column: 1/2;
+}
+.titulo-lista {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--cinza); /* cinza escuro */
+}
+
+.lista-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+@media (min-width: 640px) {
+  .lista-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .lista-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.card-campeonato {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: box-shadow 0.3s ease;
+  
+}
+/* CampeonatosList.css ou global.css */
+.card-campeonato img {
+  width: 95%;       
+  height: 30vh;      
+  object-fit: cover;  /* mantém proporção e corta o excesso */
+  border-radius: 8px;
+  display: block;    
+  margin-bottom: 10px; 
+}
+
+.card-campeonato:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.card-titulo {
+  font-size: 1.125rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--roxo);
+}
+
+.card-info {
+  font-size: 0.9rem;
+  color: #374151;
+}
+.card-info p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.3rem 0;
+}
+
+/* Status */
+.status {
+  margin-top: 1rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  width: fit-content;
+}
+.status-aberto {
+  background: #dbeafe;
+  color: #1e40af;
+}
+.status-andamento {
+  background: #d1fae5;
+  color: var(--verde);
+}
+.status-encerrado {
+  background: #f3f4f6;
+  color: var(--rosa);
+}
+.status-default {
+  background: #f9fafb;
+  color: #6b7280;
+}
+
+/* Ícones */
+.icon-roxo {
+  color: var(--roxo, #7b3fe4);
+}
+
+@media (max-width:450px) {
+.card-campeonato img {
+  width: 75%;       
+  height: 15vh;      
+  object-fit: cover;  /* mantém proporção e corta o excesso */
+  border-radius: 8px;
+  display: block;    
+  margin-bottom: 10px; 
+}
+.card-campeonato{
+  margin: 5%;
+      box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.25);
+
+} 
+.lista-cards{
+  gap: 0px;
+}
+}
